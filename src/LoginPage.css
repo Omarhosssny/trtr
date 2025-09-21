@@ -1,0 +1,39 @@
+.login-page {
+  height: 100vh;
+  background: url("https://i.ibb.co/Mf7DYKn/gym-bg.jpg") center/cover no-repeat;
+  position: relative;
+}
+
+.login-page::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.login-card {
+  position: relative;
+  z-index: 2;
+  background: #fff;
+  border-radius: 15px;
+  max-width: 400px;
+  width: 100%;
+}
+
+.login-card h2 {
+  color: #222;
+}
+
+.switch-text {
+  color: #555;
+  font-size: 0.9rem;
+}
+
+.switch-text span {
+  color: #ffcc00;
+  font-weight: bold;
+  cursor: pointer;
+}
